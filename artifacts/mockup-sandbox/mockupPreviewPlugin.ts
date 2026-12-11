@@ -45,17 +45,22 @@ export function mockupPreviewPlugin(): Plugin {
       ignore: ["**/_*/**", "**/_*.tsx"],
     });
 
-    return files.map((f) => ({
-      globKey: "./" + f.slice("src/".length),
-      importPath: path.posix.relative("src/.generated", f),
-    }));
+    return files.map((f) => {
+      if (!/^src\/components\/mockups\/(?:[\w -]+\/)*[\w .-]+\.tsx$/u.test(f)) {
+        throw new Error(`Unsupported mockup path: ${f}`);
+      }
+      return {
+        globKey: "./" + f.slice("src/".length),
+        importPath: path.posix.relative("src/.generated", f),
+      };
+    });
   }
 
   function generateSource(components: Array<DiscoveredComponent>): string {
     const entries = components
       .map(
         (c) =>
-          `  ${JSON.stringify(c.globKey)}: () => import(${JSON.stringify(c.importPath)})`,
+          `  ${JSON.stringify(c.globKey).replaceAll("<", "\\u003c")}: () => import(${JSON.stringify(c.importPath).replaceAll("<", "\\u003c")})`,
       )
       .join(",\n");
 
