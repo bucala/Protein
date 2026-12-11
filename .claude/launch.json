@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "protein-db",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["--yes", "pnpm@10.26.1", "--filter", "@workspace/protein-db", "run", "dev"],
+      "env": { "PORT": "5173", "BASE_PATH": "/" },
+      "port": 5173
+    }
+  ]
+}
