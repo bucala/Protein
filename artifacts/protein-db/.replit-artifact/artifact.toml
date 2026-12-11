@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "ProteinDB · SK/CZ"
+description = "A Slovak and Czech protein database for comparing 25 products by origin, type, flavor, price, nutrition, and retailer, with product photos and detailed shop links."
+version = "1.0.0"
+id = "artifacts/protein-db"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23364
+
+[services.development]
+run = "pnpm --filter @workspace/protein-db run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/protein-db", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/protein-db/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23364"
+BASE_PATH = "/"

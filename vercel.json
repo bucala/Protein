@@ -1,6 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "",
-  "outputDirectory": "."
+  "installCommand": "npx --yes pnpm@10.26.1 install --frozen-lockfile",
+  "buildCommand": "PORT=3000 BASE_PATH=/ npx --yes pnpm@10.26.1 --filter @workspace/protein-db run build",
+  "outputDirectory": "artifacts/protein-db/dist/public"
 }

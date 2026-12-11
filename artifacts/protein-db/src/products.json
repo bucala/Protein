@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "brand": "Vilgain",
+    "name": "Grass-Fed Whey Protein",
+    "fullName": "Vilgain Grass-Fed Whey Protein – 1000 g",
+    "type": "WPC",
+    "origin": "CZ",
+    "price": 31.9,
+    "weight": 1000,
+    "protein": 76,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Natural",
+      "Karamel",
+      "Banán",
+      "Pistácia",
+      "Cookies"
+    ],
+    "rating": 4.8,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Vilgain.sk",
+        "url": "https://www.vilgain.sk/vilgain-grass-fed-whey-protein-1000-g",
+        "price": 31.9
+      },
+      {
+        "name": "Aktin.sk",
+        "url": "https://www.aktin.sk/vilgain-grass-fed-whey-protein",
+        "price": 33.5
+      }
+    ],
+    "kcal": 374,
+    "carbs": 4.8,
+    "fat": 5,
+    "serving": 30,
+    "bcaa": 5.9,
+    "desc": "Prémiový srvátkový koncentrát (WPC) z mlieka kráv pasúcich sa na pastvinách v UK. Ultrafiltrovaný pri nízkych teplotách, sladený iba stéviou. Minimalistické zloženie bez umelých sladidiel a farbív. Dostupný v 8+ príchutiach vrátane trendovej pistácie a slaného karamelu. Najlepšie hodnotený proteín na SK/CZ trhu – 98 % odporúčaní zákazníkov, 3 000+ recenzií."
+  },
+  {
+    "id": 2,
+    "brand": "Vilgain",
+    "name": "Grass-Fed Whey Protein Isolate",
+    "fullName": "Vilgain Grass-Fed Whey Protein Isolate – 1000 g",
+    "type": "WPI",
+    "origin": "CZ",
+    "price": 37.9,
+    "weight": 1000,
+    "protein": 83,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda"
+    ],
+    "rating": 4.7,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Vilgain.sk",
+        "url": "https://www.vilgain.sk/vilgain-grass-fed-whey-protein-isolate-1000-g",
+        "price": 37.9
+      },
+      {
+        "name": "Aktin.sk",
+        "url": "https://www.aktin.sk/vilgain-grass-fed-whey-protein-isolate",
+        "price": 39.9
+      }
+    ],
+    "kcal": 348,
+    "carbs": 1.1,
+    "fat": 0.5,
+    "serving": 30,
+    "bcaa": 7.1,
+    "desc": "Prémiový srvátkový izolát z mlieka kráv pasúcich sa na írskych a britských pastvinách. 83 % bielkovín, minimum tuku a cukru. Sladený stéviou, bez sóje, vajec, orechov a lepku. Pre tých, ktorí hľadajú to najčistejšie. Skvelý pre ľudí sledujúcich každú kalóriu."
+  },
+  {
+    "id": 3,
+    "brand": "Vilgain",
+    "name": "Lactose Free Whey Protein",
+    "fullName": "Vilgain Lactose Free Whey Protein – 1000 g",
+    "type": "WPC",
+    "origin": "CZ",
+    "price": 29.99,
+    "weight": 1000,
+    "protein": 75,
+    "flavors": [
+      "Čokoládový šejk",
+      "Čučoriedka",
+      "Vanilka",
+      "Karamel"
+    ],
+    "rating": 4.7,
+    "lactoseFree": true,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Vilgain.sk",
+        "url": "https://www.vilgain.sk/vilgain-lactose-free-whey-protein-1000-g",
+        "price": 29.99
+      },
+      {
+        "name": "Aktin.sk",
+        "url": "https://www.aktin.sk/vilgain-lactose-free-whey-protein",
+        "price": 31.9
+      }
+    ],
+    "kcal": 368,
+    "carbs": 4.5,
+    "fat": 4.8,
+    "serving": 30,
+    "bcaa": 5.7,
+    "desc": "Bezlaktózový srvátkový proteín pre ľudí s intoleranciou laktózy. Ultrafiltrovaný pri nízkych teplotách. 75 % bielkovín, prírodné sladenie stéviou. Bez umelých farbív a sladidiel. Vilgain Lactose Free je ideálny aj pre ľudí s citlivým trávením."
+  },
+  {
+    "id": 4,
+    "brand": "Vilgain",
+    "name": "Clear Whey Isolate",
+    "fullName": "Vilgain Clear Whey Isolate – 500 g",
+    "type": "WPI",
+    "origin": "CZ",
+    "price": 29.9,
+    "weight": 500,
+    "protein": 84,
+    "flavors": [
+      "Jahoda Limonáda",
+      "Citrón",
+      "Pink grapefruit",
+      "Broskyňa"
+    ],
+    "rating": 4.6,
+    "lactoseFree": true,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Vilgain.sk",
+        "url": "https://www.vilgain.sk/vilgain-clear-whey-isolate-500-g",
+        "price": 29.9
+      },
+      {
+        "name": "Alza.sk",
+        "url": "https://www.alza.sk/vilgain-clear-whey-isolate",
+        "price": 31.9
+      }
+    ],
+    "kcal": 90,
+    "carbs": 0.2,
+    "fat": 0.1,
+    "serving": 25,
+    "bcaa": 6.8,
+    "desc": "Clear srvátkový izolát s konzistenciou ovocnej limonády. 98 % čistý WPI sladený prírodnými steviol-glykozidmi. Bez mliečnej štruktúry, ideálny vychladený ako letný drink. Bez cukru, bez tuku. Vilgain Clear Whey Isolate je trendový clear proteín s excelentnou chuťou."
+  },
+  {
+    "id": 5,
+    "brand": "Voxberg",
+    "name": "Whey Protein 100",
+    "fullName": "Voxberg Whey Protein 100 – 990 g",
+    "type": "WPC",
+    "origin": "SK",
+    "price": 33.92,
+    "weight": 990,
+    "protein": 77,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Biela čokoláda & Malina",
+      "Biela čokoláda & Karamel",
+      "Cookies",
+      "Slaný karamel",
+      "Vanilka & Jahoda"
+    ],
+    "rating": 4.2,
+    "lactoseFree": true,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Voxberg.com",
+        "url": "https://www.voxberg.com/produkty/proteiny/whey-100",
+        "price": 33.92
+      },
+      {
+        "name": "BodyWorld.sk",
+        "url": "https://www.bodyworld.eu/sk/sk/voxberg-whey-100-990-g-7987",
+        "price": 35.9
+      }
+    ],
+    "kcal": 372,
+    "carbs": 3.8,
+    "fat": 4.6,
+    "serving": 30,
+    "bcaa": 5.8,
+    "desc": "Slovenský srvátkový koncentrát vyrobený CFM metódou s pridaným L-leucínom (3 g/dávku) pre maximálnu proteosyntézu. Bez laktózy a lepku, najkvalitnejšie suroviny z EÚ. Voxberg je slovenský výrobca z Bratislavy so zameraním na čisté zloženie a výbornú chuť."
+  },
+  {
+    "id": 6,
+    "brand": "Voxberg",
+    "name": "Complex Protein",
+    "fullName": "Voxberg Complex Protein – 990 g",
+    "type": "Blend",
+    "origin": "SK",
+    "price": 37.26,
+    "weight": 990,
+    "protein": 80,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Karamel"
+    ],
+    "rating": 4,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Voxberg.com",
+        "url": "https://www.voxberg.com/produkty/proteiny/complex-protein",
+        "price": 37.26
+      },
+      {
+        "name": "BodyWorld.sk",
+        "url": "https://www.bodyworld.eu/sk/sk/voxberg-complex-protein-990-g-8000",
+        "price": 39.9
+      }
+    ],
+    "kcal": 374,
+    "carbs": 5.2,
+    "fat": 5.1,
+    "serving": 30,
+    "bcaa": 5.5,
+    "desc": "Viaczložkový proteín z troch zdrojov: srvátkový koncentrát (46 %), mliečny koncentrát (25 %) a vaječná bielkovina (23 %). Kombinácia rýchlych a pomalých bielkovín zabezpečuje dlhotrvajúci prísun aminokyselín. 24 g bielkovín na dávku, menej ako 0,5 g cukru."
+  },
+  {
+    "id": 7,
+    "brand": "Voxberg",
+    "name": "Women's Protein",
+    "fullName": "Voxberg Women's Protein – 990 g",
+    "type": "WPC",
+    "origin": "SK",
+    "price": 35.91,
+    "weight": 990,
+    "protein": 77,
+    "flavors": [
+      "Vanilka & Malina",
+      "Biela čokoláda & Karamel",
+      "Čokoláda"
+    ],
+    "rating": 4.3,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Voxberg.com",
+        "url": "https://www.voxberg.com/produkty/proteiny/womens-protein",
+        "price": 35.91
+      },
+      {
+        "name": "BodyWorld.sk",
+        "url": "https://www.bodyworld.eu/sk/sk/voxberg-womens-protein",
+        "price": 37.9
+      }
+    ],
+    "kcal": 370,
+    "carbs": 4.8,
+    "fat": 4.7,
+    "serving": 30,
+    "bcaa": 5.6,
+    "desc": "Srvátkový proteín špeciálne formulovaný pre ženy. Doplnený o Garciniu kambodžskú, vitamín D, kyselinu listovú, zinok a železo – látky podporujúce metabolizmus a energetický systém. Lahodné príchute, kvalitný WPC základ."
+  },
+  {
+    "id": 8,
+    "brand": "Voxberg",
+    "name": "Vegan Protein",
+    "fullName": "Voxberg Vegan Protein – 480 g",
+    "type": "Vegan",
+    "origin": "SK",
+    "price": 20.79,
+    "weight": 480,
+    "protein": 72,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda"
+    ],
+    "rating": 4.2,
+    "lactoseFree": true,
+    "vegan": true,
+    "wheyBased": false,
+    "shops": [
+      {
+        "name": "Voxberg.com",
+        "url": "https://www.voxberg.com/produkty/proteiny/vegan-protein",
+        "price": 20.79
+      },
+      {
+        "name": "BodyWorld.sk",
+        "url": "https://www.bodyworld.eu/sk/sk/voxberg-vegan-protein",
+        "price": 22.9
+      }
+    ],
+    "kcal": 360,
+    "carbs": 7.1,
+    "fat": 5.5,
+    "serving": 30,
+    "bcaa": 4.6,
+    "desc": "Slovenský vegánsky proteín z hrachového izolátu a izolátu z fazúľ. Doplnený o komplex vitamínov vrátane vitamínu B12, ktorého má telo na vegánskej strave nedostatok. Bez laktózy, bez lepku, kompletné aminokyselinové spektrum."
+  },
+  {
+    "id": 9,
+    "brand": "Prom-in",
+    "name": "CFM Pure Performance",
+    "fullName": "Prom-in CFM Pure Performance – 1000 g",
+    "type": "WPC",
+    "origin": "CZ",
+    "price": 36.9,
+    "weight": 1000,
+    "protein": 83,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Natural",
+      "Cookies",
+      "Karamel",
+      "Banán"
+    ],
+    "rating": 4.7,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Prom-in.sk",
+        "url": "https://www.prom-in.sk/prom-in-cfm-pure-performance",
+        "price": 36.9
+      },
+      {
+        "name": "Fitness007.sk",
+        "url": "https://www.fitness007.sk/prom-in-cfm-pure-performance",
+        "price": 38.5
+      }
+    ],
+    "kcal": 362,
+    "carbs": 3.8,
+    "fat": 4.1,
+    "serving": 30,
+    "bcaa": 6.2,
+    "desc": "CFM Pure Performance je vlajkový produkt českého výrobcu Prom-in. Vyrobený metódou Cross-Flow Microfiltration (CFM) – najšetrnejší spôsob spracovania srvátky. 83 % bielkovín, dlhodobo najpredávanejší proteín na CZ/SK trhu s vynikajúcim pomerom cena/výkon."
+  },
+  {
+    "id": 10,
+    "brand": "Prom-in",
+    "name": "Wellness Whey",
+    "fullName": "Prom-in Wellness Whey – 2250 g",
+    "type": "WPC",
+    "origin": "CZ",
+    "price": 59.9,
+    "weight": 2250,
+    "protein": 80,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Banán",
+      "Karamel",
+      "Cookies"
+    ],
+    "rating": 4.6,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Prom-in.sk",
+        "url": "https://www.prom-in.sk/prom-in-wellness-whey",
+        "price": 59.9
+      },
+      {
+        "name": "Alza.sk",
+        "url": "https://www.alza.sk/prom-in-wellness-whey-2250g",
+        "price": 62.9
+      }
+    ],
+    "kcal": 370,
+    "carbs": 5,
+    "fat": 4.9,
+    "serving": 30,
+    "bcaa": 6,
+    "desc": "Prom-in Wellness Whey je ekonomické 2,25 kg balenie srvátkového koncentrátu. WPC z mlieka holandských kráv, 80 % bielkovín. Výborná cena na kilogram. Skvelý pre pravidelných cvičencov, ktorí spotrebujú veľké množstvo proteínu."
+  },
+  {
+    "id": 11,
+    "brand": "Nutrend",
+    "name": "100% Whey Protein",
+    "fullName": "Nutrend 100% Whey Protein – 1000 g",
+    "type": "WPC",
+    "origin": "CZ",
+    "price": 27.9,
+    "weight": 1000,
+    "protein": 78,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Orech",
+      "Karamel",
+      "Cookies",
+      "Banán",
+      "Cappuccino"
+    ],
+    "rating": 4.5,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Nutrend.sk",
+        "url": "https://www.nutrend.sk/100-whey-protein",
+        "price": 27.9
+      },
+      {
+        "name": "GymBeam.sk",
+        "url": "https://gymbeam.sk/nutrend-100-whey-protein-1000g.html",
+        "price": 29.9
+      }
+    ],
+    "kcal": 371,
+    "carbs": 5.2,
+    "fat": 5.5,
+    "serving": 30,
+    "bcaa": 5.8,
+    "desc": "Nutrend 100% Whey je nový reformulovaný proteín v 16 príchutiach. Dostupný v každom fitku, lekárni a e-shope na Slovensku. Čistý WPC s 78 % bielkovín za dostupnú cenu. Ideálny pre začiatočníkov aj pokročilých."
+  },
+  {
+    "id": 12,
+    "brand": "Nutrend",
+    "name": "Hydro Whey",
+    "fullName": "Nutrend Hydro Whey – 800 g",
+    "type": "WPH",
+    "origin": "CZ",
+    "price": 49.9,
+    "weight": 800,
+    "protein": 87,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Natural"
+    ],
+    "rating": 4.6,
+    "lactoseFree": true,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Nutrend.sk",
+        "url": "https://www.nutrend.sk/hydro-whey",
+        "price": 49.9
+      },
+      {
+        "name": "GymBeam.sk",
+        "url": "https://gymbeam.sk/nutrend-hydro-whey.html",
+        "price": 52.9
+      }
+    ],
+    "kcal": 340,
+    "carbs": 1.8,
+    "fat": 1.5,
+    "serving": 25,
+    "bcaa": 7.1,
+    "desc": "Nutrend Hydro Whey je hydrolyzovaný srvátkový proteín (WPH) – rýchlo vstrebateľný s 87 % bielkovín. Bez laktózy, minimálny obsah tuku a sacharidov. Pre profesionálnych športovcov a ľudí s laktózovou intoleranciou."
+  },
+  {
+    "id": 13,
+    "brand": "Nutrend",
+    "name": "Iso Whey Prozero",
+    "fullName": "Nutrend Iso Whey Prozero – 2250 g",
+    "type": "WPI",
+    "origin": "CZ",
+    "price": 62.9,
+    "weight": 2250,
+    "protein": 85,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Biela čokoláda",
+      "Cappuccino",
+      "Cookies"
+    ],
+    "rating": 4.6,
+    "lactoseFree": true,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Nutrend.sk",
+        "url": "https://www.nutrend.sk/iso-whey-prozero",
+        "price": 62.9
+      },
+      {
+        "name": "Alza.sk",
+        "url": "https://www.alza.sk/nutrend-iso-whey-prozero",
+        "price": 65.9
+      }
+    ],
+    "kcal": 350,
+    "carbs": 2.2,
+    "fat": 1.8,
+    "serving": 25,
+    "bcaa": 7,
+    "desc": "Nutrend Iso Whey Prozero je srvátkový izolát bez laktózy a cukru v ekonomickom 2,25 kg balení. 85 % bielkovín na 100 g. Skvelá cena za kilogram pri veľkom balení. Dostupný v 6+ príchutiach."
+  },
+  {
+    "id": 14,
+    "brand": "GymBeam",
+    "name": "True Whey",
+    "fullName": "GymBeam True Whey – 1000 g",
+    "type": "WPC",
+    "origin": "SK",
+    "price": 29.9,
+    "weight": 1000,
+    "protein": 78,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Karamel",
+      "Cookies",
+      "Natural",
+      "Banán",
+      "Pistácia",
+      "Arašidové maslo"
+    ],
+    "rating": 4.5,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "GymBeam.sk",
+        "url": "https://gymbeam.sk/true-whey-gymbeam.html",
+        "price": 29.9
+      },
+      {
+        "name": "Heureka.sk",
+        "url": "https://proteiny.heureka.sk/gymbeam-true-whey-1000-g/",
+        "price": 29.9
+      }
+    ],
+    "kcal": 375,
+    "carbs": 4.5,
+    "fat": 5.2,
+    "serving": 30,
+    "bcaa": 5.9,
+    "desc": "GymBeam True Whey je vlajkový produkt slovenského e-shopu GymBeam. CFM spracovanie, 78 % bielkovín, 14 príchutí. GLP-1 friendly. Výborná cena, rýchle doručenie po celom Slovensku. Vhodný pre všetkých aktívnych ľudí."
+  },
+  {
+    "id": 15,
+    "brand": "GymBeam",
+    "name": "Pure IsoWhey",
+    "fullName": "GymBeam Pure IsoWhey – 1000 g",
+    "type": "WPI",
+    "origin": "SK",
+    "price": 44.9,
+    "weight": 1000,
+    "protein": 85,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Natural",
+      "Karamel"
+    ],
+    "rating": 4.5,
+    "lactoseFree": true,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "GymBeam.sk",
+        "url": "https://gymbeam.sk/protein-pure-isowhey-gymbeam.html",
+        "price": 44.9
+      },
+      {
+        "name": "Heureka.sk",
+        "url": "https://proteiny.heureka.sk/gymbeam-pure-isowhey-1000-g/",
+        "price": 44.9
+      }
+    ],
+    "kcal": 355,
+    "carbs": 2.1,
+    "fat": 1.8,
+    "serving": 25,
+    "bcaa": 7.2,
+    "desc": "GymBeam Pure IsoWhey je srvátkový izolát (WPI) vyrobený kombináciou mikrofiltrácie a ultrafiltrácie. 85 % bielkovín, bez laktózy, minimum tuku a cukru. Pre ľudí s intoleranciou laktózy a náročných športovcov."
+  },
+  {
+    "id": 16,
+    "brand": "GymBeam",
+    "name": "Clear Whey IsoFue",
+    "fullName": "GymBeam Clear Whey IsoFue – 500 g",
+    "type": "WPI",
+    "origin": "SK",
+    "price": 39.9,
+    "weight": 500,
+    "protein": 88,
+    "flavors": [
+      "Vodný melón",
+      "Broskyňový ľadový čaj",
+      "Citrón-limetka",
+      "Zelené jablko",
+      "Mango-marakuja"
+    ],
+    "rating": 4.6,
+    "lactoseFree": true,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "GymBeam.sk",
+        "url": "https://gymbeam.sk/protein-clear-whey-isofue-gymbeam.html",
+        "price": 39.9
+      }
+    ],
+    "kcal": 88,
+    "carbs": 0,
+    "fat": 0,
+    "serving": 25,
+    "bcaa": 6.8,
+    "desc": "Clear Whey IsoFue je transparentný srvátkový izolát s konzistenciou ovocnej limonády. 88 % bielkovín, bez cukru, bez tuku. Skvelý ako letný drink s ľadom. GLP-1 friendly. CFM spracovanie."
+  },
+  {
+    "id": 17,
+    "brand": "Kompava",
+    "name": "Whey Protein 80",
+    "fullName": "Kompava Whey Protein 80 – 2000 g",
+    "type": "WPC",
+    "origin": "SK",
+    "price": 29.9,
+    "weight": 2000,
+    "protein": 80,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Karamel",
+      "Natural"
+    ],
+    "rating": 4.3,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Kompava.sk",
+        "url": "https://www.kompava.sk/kompava-whey-protein-80",
+        "price": 29.9
+      },
+      {
+        "name": "Heureka.sk",
+        "url": "https://proteiny.heureka.sk/kompava-whey-protein-80-2000-g/",
+        "price": 29.9
+      }
+    ],
+    "kcal": 378,
+    "carbs": 5.6,
+    "fat": 5,
+    "serving": 30,
+    "bcaa": 5.5,
+    "desc": "Kompava Whey Protein 80 je slovenský srvátkový koncentrát s 80 % bielkovín v ekonomickom 2 kg balení. Výrobca zameraný na čistotu a zdravie. Ideálny pre každodenné užívanie s výborným pomerom cena/výkon."
+  },
+  {
+    "id": 18,
+    "brand": "Koliba",
+    "name": "WPC 80 Protein",
+    "fullName": "Koliba WPC 80 Protein – 1000 g",
+    "type": "WPC",
+    "origin": "SK",
+    "price": 23.9,
+    "weight": 1000,
+    "protein": 80,
+    "flavors": [
+      "Natural"
+    ],
+    "rating": 4.2,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Heureka.sk",
+        "url": "https://proteiny.heureka.sk/koliba-wpc-80-protein-1000-g/",
+        "price": 23.9
+      }
+    ],
+    "kcal": 376,
+    "carbs": 5,
+    "fat": 4.9,
+    "serving": 30,
+    "bcaa": 5.6,
+    "desc": "Koliba WPC 80 je 100 % slovenský srvátkový proteínový koncentrát vyrobený z čerstvej srvátky tuzemského pôvodu. Chutný a dobre rozpustný, ~80 % bielkovín. Bez umelých farbív a plnidiel. Pre tých, ktorí chcú podporiť slovenského výrobcu."
+  },
+  {
+    "id": 19,
+    "brand": "Aktin (Vilgain)",
+    "name": "Whey Protein",
+    "fullName": "Aktin Srvátkový proteín – 1000 g",
+    "type": "WPC",
+    "origin": "CZ",
+    "price": 28.9,
+    "weight": 1000,
+    "protein": 76,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Slaný karamel",
+      "Natural"
+    ],
+    "rating": 4.5,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Aktin.sk",
+        "url": "https://www.aktin.sk/srvatkovy-protein-1000-g",
+        "price": 28.9
+      },
+      {
+        "name": "Heureka.sk",
+        "url": "https://proteiny.heureka.sk/aktin-srvatkovy-protein-1000-g/",
+        "price": 28.9
+      }
+    ],
+    "kcal": 370,
+    "carbs": 5.1,
+    "fat": 5.2,
+    "serving": 30,
+    "bcaa": 5.8,
+    "desc": "Aktin (e-shop skupiny Vilgain) Srvátkový proteín z mlieka kráv voľne sa pasúcich na írskych farmách. 100 % prírodný, sladený stéviou, prírodné arómy. Bez umelých sladidiel a farbív. Krémová konzistencia, výborná chuť."
+  },
+  {
+    "id": 20,
+    "brand": "BioTech USA",
+    "name": "Iso Whey Zero",
+    "fullName": "BioTech USA Iso Whey Zero – 500 g",
+    "type": "WPI",
+    "origin": "EU",
+    "price": 29.9,
+    "weight": 500,
+    "protein": 86,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Karamel",
+      "Cookies",
+      "Banán",
+      "Biela čokoláda"
+    ],
+    "rating": 4.6,
+    "lactoseFree": true,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "BioTechUSA.sk",
+        "url": "https://www.biotechusa.sk/iso-whey-zero",
+        "price": 29.9
+      },
+      {
+        "name": "GymBeam.sk",
+        "url": "https://gymbeam.sk/biotech-usa-iso-whey-zero.html",
+        "price": 31.9
+      }
+    ],
+    "kcal": 352,
+    "carbs": 2.5,
+    "fat": 1.9,
+    "serving": 25,
+    "bcaa": 7,
+    "desc": "BioTech USA Iso Whey Zero je srvátkový izolát bez laktózy, cukru, glukózy a farbív. 86 % bielkovín. Maďarská značka s celoeurópskou distribúciou dostupná na Slovensku. 7+ príchutí. Ideálny pri laktózovej intoleranc ii a pri redukcii."
+  },
+  {
+    "id": 21,
+    "brand": "Scitec Nutrition",
+    "name": "100% Whey Professional",
+    "fullName": "Scitec 100% Whey Professional – 2350 g",
+    "type": "WPC",
+    "origin": "EU",
+    "price": 42.9,
+    "weight": 2350,
+    "protein": 77,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Karamel",
+      "Cookies",
+      "Orech",
+      "Banán",
+      "Pistácia",
+      "Cappuccino"
+    ],
+    "rating": 4.5,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "Scitecnutrition.com/sk",
+        "url": "https://www.scitecnutrition.com/sk/100-whey-professional",
+        "price": 42.9
+      },
+      {
+        "name": "GymBeam.sk",
+        "url": "https://gymbeam.sk/scitec-100-whey-professional-2350g.html",
+        "price": 44.9
+      }
+    ],
+    "kcal": 375,
+    "carbs": 5.8,
+    "fat": 5.5,
+    "serving": 30,
+    "bcaa": 5.7,
+    "desc": "Scitec 100% Whey Professional je maďarský srvátkový proteín preslávený výbornými príchuťami. Dostupný v 2,35 kg balení za výbornú cenu. Zmes WPC a WPI. Viac ako 20 príchutí – najlepší výber pre tých, komu záleží na chuti."
+  },
+  {
+    "id": 22,
+    "brand": "MyProtein",
+    "name": "Impact Whey Protein",
+    "fullName": "MyProtein Impact Whey Protein – 1000 g",
+    "type": "WPC",
+    "origin": "EU",
+    "price": 29.9,
+    "weight": 1000,
+    "protein": 79,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Natural",
+      "Karamel",
+      "Cookies",
+      "Orech",
+      "Banán"
+    ],
+    "rating": 4.4,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "MyProtein.com/sk-sk",
+        "url": "https://www.myprotein.com/sk-sk/nutrition/protein/impact-whey-protein/10530943.html",
+        "price": 29.9
+      },
+      {
+        "name": "Alza.sk",
+        "url": "https://www.alza.sk/myprotein-impact-whey-protein",
+        "price": 32.9
+      }
+    ],
+    "kcal": 386,
+    "carbs": 5.5,
+    "fat": 5.1,
+    "serving": 30,
+    "bcaa": 5.5,
+    "desc": "MyProtein Impact Whey je jeden z najpredávanejších proteínov na svete. Britský výrobca s priamym doručením na Slovensko. 79 % bielkovín, výborná cena pri akciách (často -40%). Viac ako 50 príchutí."
+  },
+  {
+    "id": 23,
+    "brand": "ESN",
+    "name": "Designer Whey",
+    "fullName": "ESN Designer Whey Protein – 1000 g",
+    "type": "WPC",
+    "origin": "EU",
+    "price": 38.9,
+    "weight": 1000,
+    "protein": 81,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Cookies",
+      "Karamel",
+      "Orech",
+      "Jahoda"
+    ],
+    "rating": 4.6,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "ESN.com",
+        "url": "https://www.esn.com/products/designer-whey",
+        "price": 38.9
+      },
+      {
+        "name": "GymBeam.sk",
+        "url": "https://gymbeam.sk/esn-designer-whey.html",
+        "price": 40.9
+      }
+    ],
+    "kcal": 363,
+    "carbs": 4.5,
+    "fat": 4.6,
+    "serving": 30,
+    "bcaa": 5.8,
+    "desc": "ESN Designer Whey je momentálne najrýchlejšie rastúci nemecký proteín aj na SK trhu. 81 % bielkovín, prémiové nemecké suroviny, výnimočne krémové príchute. Obľúbený hlavne pre svoju chuť a textúru."
+  },
+  {
+    "id": 24,
+    "brand": "Dymatize",
+    "name": "ISO100 Hydrolyzed",
+    "fullName": "Dymatize ISO100 Hydrolyzed – 620 g",
+    "type": "WPH",
+    "origin": "Global",
+    "price": 59.9,
+    "weight": 620,
+    "protein": 90,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Karamel",
+      "Cookies"
+    ],
+    "rating": 4.8,
+    "lactoseFree": true,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "GymBeam.sk",
+        "url": "https://gymbeam.sk/dymatize-iso100-hydrolyzed.html",
+        "price": 59.9
+      },
+      {
+        "name": "Alza.sk",
+        "url": "https://www.alza.sk/dymatize-iso100-hydrolyzed",
+        "price": 62.9
+      }
+    ],
+    "kcal": 340,
+    "carbs": 2,
+    "fat": 0.9,
+    "serving": 25,
+    "bcaa": 7.2,
+    "desc": "Dymatize ISO100 je hydrolyzovaný srvátkový izolát s 90 % bielkovín – najrýchlejšie vstrebateľný proteín dostupný na trhu. Bez laktózy, bez cukru. Certifikovaný pre profesionálnych športovcov. Americká prémiová značka dostupná v SR."
+  },
+  {
+    "id": 25,
+    "brand": "Optimum Nutrition",
+    "name": "Gold Standard 100% Whey",
+    "fullName": "Optimum Nutrition Gold Standard 100% Whey – 900 g",
+    "type": "Blend",
+    "origin": "Global",
+    "price": 47.9,
+    "weight": 900,
+    "protein": 80,
+    "flavors": [
+      "Čokoláda",
+      "Vanilka",
+      "Jahoda",
+      "Cookies",
+      "Karamel",
+      "Banán"
+    ],
+    "rating": 4.8,
+    "lactoseFree": false,
+    "vegan": false,
+    "wheyBased": true,
+    "shops": [
+      {
+        "name": "GymBeam.sk",
+        "url": "https://gymbeam.sk/optimum-nutrition-gold-standard-whey.html",
+        "price": 47.9
+      },
+      {
+        "name": "Alza.sk",
+        "url": "https://www.alza.sk/optimum-nutrition-gold-standard-whey",
+        "price": 49.9
+      }
+    ],
+    "kcal": 376,
+    "carbs": 3.4,
+    "fat": 3.6,
+    "serving": 30,
+    "bcaa": 5.5,
+    "desc": "ON Gold Standard je globálny benchmark srvátkových proteínov s desaťročiami tradície. Zmes WPC, WPI a WPH. 80 % bielkovín, skvelá chuť. Dostupný v SR cez GymBeam a Alza. Referenčný proteín, s ktorým porovnávajú ostatné."
+  }
+]
